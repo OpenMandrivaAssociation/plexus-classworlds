@@ -1,5 +1,5 @@
 Name:		plexus-classworlds
-Version:	2.12.1
+Version:	2.12.2
 Release:	1
 Summary:	Plexus Classworlds classloader framework
 Group:		Development/Java
@@ -16,7 +16,9 @@ Requires:	java-current
 %description
 Classworlds is a framework for container developers who require complex
 manipulation of Java's ClassLoaders. This package builds %{version} from
-source. 2.12.0 makes loadGlob require every glob segment to match.
+source. 2.12.2 exposes packages reached through realm imports and
+through an exact class import, and keeps a realm's own package on
+Java 8. 2.12.0 makes loadGlob require every glob segment to match.
 2.11 restores the deprecated org.codehaus.classworlds package and sets
 Automatic-Module-Name. The 2.7.0 jar is installed beside it for callers
 that pin that release.
